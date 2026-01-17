@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<canvas id="fireworks"></canvas>
+<body>
+  <div class="app-container">
+    <!-- Left section: create task -->
+    <div class="task-creator">
+      <h2>📝 To-Do List</h2>
+      <div class="input-group">
+        <input type="text" id="taskInput" placeholder="Enter a task">
+      </div>
+      <div class="input-group">
+        <input type="text" id="noteInput" placeholder="Note">
+      </div>
+      <div class="input-group">
+        <input type="date" id="deadlineInput">
+      </div>
+      <div class="input-group">
+        <button id="addBtn">Add</button>
+      </div>
+    </div>
+
+    <!-- Right section: task list -->
+    <div class="task-list-container">
+      <ul id="taskList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
